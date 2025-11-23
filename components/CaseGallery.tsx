@@ -12,7 +12,7 @@ interface CaseGalleryProps {
 
 function CaseGalleryContent({ allCases, allTags }: CaseGalleryProps) {
   const [selectedTag, setSelectedTag] = useState<string>('All');
-  const { language, setLanguage, t } = useI18n();
+  const { language, setLanguage, t, convertText } = useI18n();
 
   const cases = selectedTag === 'All'
     ? allCases
@@ -64,7 +64,7 @@ function CaseGalleryContent({ allCases, allTags }: CaseGalleryProps) {
                   : 'bg-white'
               }`}
             >
-              {tag}
+              {convertText(tag)}
             </button>
           ))}
         </div>

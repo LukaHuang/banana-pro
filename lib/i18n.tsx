@@ -111,6 +111,7 @@ const translations = {
     'card.vertexai': 'Vertex AI',
     'card.viewSource': '查看來源',
     'footer.text': '由 Next.js & RetroUI 風格驅動',
+    'footer.source': '提詞來自',
     'language.toggle': 'EN',
   },
   en: {
@@ -148,6 +149,17 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       if (translated !== text) {
         return translated;
       }
+
+      // If text contains ' / ', split and translate each part
+      if (text.includes(' / ')) {
+        const parts = text.split(' / ');
+        const translatedParts = parts.map(part => {
+          const partTranslated = translateToZh(part.trim());
+          return partTranslated !== part.trim() ? partTranslated : convertToTraditional(part.trim());
+        });
+        return translatedParts.join(' / ');
+      }
+
       // If no translation found, convert simplified to traditional Chinese
       return convertToTraditional(text);
     }

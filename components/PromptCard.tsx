@@ -45,7 +45,7 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
         <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
           <h2 className="text-2xl font-black uppercase leading-tight text-black">{data.title}</h2>
           <span className="inline-block rotate-1 transform border-2 border-black bg-yellow-400 px-3 py-1 text-xs font-bold uppercase text-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
-            {data.tag}
+            {convertText(data.tag)}
           </span>
         </div>
 
@@ -117,13 +117,13 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
         <div className="grid grid-cols-3 gap-3">
           <button
             onClick={handleCopyPrompt}
-            className="border-2 border-black bg-green-400 py-3 text-center font-black uppercase text-sm shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:bg-green-500 hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px]"
+            className="border-2 border-black bg-green-400 py-3 text-center font-black uppercase text-sm text-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:bg-green-500 hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px]"
           >
             {copied ? t('card.copied') : t('card.copy')}
           </button>
           <button
             onClick={handleOpenVertexAI}
-            className="border-2 border-black bg-purple-400 py-3 text-center font-black uppercase text-xs shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:bg-purple-500 hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px]"
+            className="border-2 border-black bg-purple-400 py-3 text-center font-black uppercase text-xs text-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:bg-purple-500 hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px]"
           >
             {t('card.vertexai')}
           </button>
@@ -132,7 +132,7 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
               href={data.source}
               target="_blank"
               rel="noopener noreferrer"
-              className="border-2 border-black bg-blue-500 py-3 text-center font-black text-white uppercase text-xs shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:bg-blue-600 hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px]"
+              className="border-2 border-black bg-blue-500 py-3 text-center font-black uppercase text-xs text-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:bg-blue-600 hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px]"
             >
               {t('card.viewSource')}
             </a>

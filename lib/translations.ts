@@ -1,5 +1,31 @@
 // English to Traditional Chinese translation map for alt_text and prompts
 export const en2zhMap: Record<string, string> = {
+  // Tags / Capability Types
+  'Cinematic Photo': '電影攝影',
+  'Image Editing': '圖像編輯',
+  'Maps Layout': '地圖佈局',
+  'Multi Character': '多角色',
+  'Pattern Design': '圖案設計',
+  'Physics': '物理',
+  'Stylized Characters': '風格化角色',
+  'Surreal Concepts': '超現實概念',
+  'Typography': '字體設計',
+  'General': '一般',
+
+  // Capability Codes
+  'C1': 'C1',
+  'C2': 'C2',
+  'C3': 'C3',
+  'C4': 'C4',
+  'C5': 'C5',
+  'C6': 'C6',
+  'C7': 'C7',
+  'C8': 'C8',
+  'C9': 'C9',
+
+  // Combined tags (for array capability_type)
+  'Image Editing / Cinematic Photo': '圖像編輯 / 電影攝影',
+
   // Case 1
   'A cozy dining table, wall clock showing exactly 11:15, and a crystal wine glass filled to the rim.':
     '一個溫馨的餐桌場景，牆上的時鐘顯示正好 11:15，以及一個盛滿到邊緣的水晶酒杯。',
