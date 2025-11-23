@@ -222,10 +222,6 @@ export const en2zhMap: Record<string, string> = {
   'The outfit from the reference image isolated as a clean e-commerce product photo on a simple white or transparent background.':
     '參考圖像中的服裝被隔離為乾淨的電商產品照片，背景為簡單的白色或透明。',
 
-  // Case 143
-  'A man with a face identical to the uploaded selfie, dressed like the main character from GTA: Vice City, leans against a retro 1980s sports car on Ocean Drive. The background features art-deco buildings, palm trees, neon signs, and a pink-purple sunset reflecting on wet asphalt. The scene has a neon glow and a soft blur of nightlife, captured in a low-angle cinematic shot with dramatic shadows.':
-    '一個臉部與上傳自拍照相同的男子，穿著像 GTA：罪惡城市的主角，靠在海洋大道上一輛復古的 1980 年代跑車上。背景有裝飾藝術風格的建築、棕櫚樹、霓虹燈招牌，以及粉紫色的日落倒映在濕潤的柏油路上。場景帶有霓虹光暈和夜生活的柔和模糊，以低角度電影拍攝手法捕捉，帶有戲劇性的陰影。',
-
   // Case 144
   'A hyper-realistic landscape image of a man sitting on a ledge off a cliff, wearing a black t-shirt with \'NANO BANANA\', distressed blue jeans, and Oakley sunglasses. He holds a drone remote control, with his English bulldog beside him. The breathtaking view shows two mountainous gorges, a clear blue river, patches of autumn colors, and a sunny sky with scattered clouds. The scene is captured in 8K resolution, emphasizing natural lighting and realism.':
     '一張超逼真的風景照片，一個男子坐在懸崖邊緣，穿著印有「NANO BANANA」的黑色 T 恤、破洞藍色牛仔褲和 Oakley 太陽眼鏡。他拿著無人機遙控器，旁邊是他的英國鬥牛犬。令人驚嘆的景色顯示兩個山谷峽谷、清澈的藍色河流、秋色斑塊，以及有零星雲朵的晴朗天空。場景以 8K 解析度捕捉，強調自然光線和寫實感。',
