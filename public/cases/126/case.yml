@@ -1,13 +1,13 @@
-title: 橙色风格的用户界面设计
+title: 橙色風格的用戶界面設計
 author: 沃垠AI
 author_link: ''
 source_links:
 - url: https://mp.weixin.qq.com/s/DMC3xioLV8gwp8iaT8zQlQ
 image: 208.output.1.png
-alt_text: 一张以橙色为主色调的用户界面设计，风格与参考图相似
+alt_text: 一張以橙色為主色調的用戶界面設計，風格與參考圖相似
 reference_images:
 - 208.input.1.png
-prompt: 参考这张图，生成一张类似风格的UI，主色调改为橙色。
+prompt: 參考這張圖，生成一張類似風格的UI，主色調改為橙色。
 submitter: ''
 submitter_link: ''
 capability_code: C8

@@ -1,13 +1,13 @@
-title: 手办材质和上色
+title: 手辦材質和上色
 author: 歸藏(guizang.ai)
 author_link: https://x.com/op7418
 source_links:
 - url: https://mp.weixin.qq.com/s/-7bHmqlWcTn_Sj7A1I_dFQ
 image: 128.output.1.png
-alt_text: 为手办完成材质添加和上色，周围环境符合角色设定
+alt_text: 為手辦完成材質添加和上色，周圍環境符合角色設定
 reference_images:
 - 128.input.1.png
-prompt: 为这张手办完成材质添加和上色，同时将周围环境变为符合角色设定的环境
+prompt: 為這張手辦完成材質添加和上色，同時將周圍環境變為符合角色設定的環境
 submitter: ''
 submitter_link: ''
 capability_code: C5

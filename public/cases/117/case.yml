@@ -1,12 +1,12 @@
-title: Gemini 3 Pro 主要功能亮点介绍
-author: AIGC 创意猎人
+title: Gemini 3 Pro 主要功能亮點介紹
+author: AIGC 創意獵人
 author_link: ''
 source_links:
 - url: https://mp.weixin.qq.com/s/DvM-1_aVjItH_WunNeQ3ew
 image: 436.output.1.webp
-alt_text: 一页PPT展示Gemini 3 Pro的主要功能亮点，采用谷歌的视觉风格，包含图表和文本信息
+alt_text: 一頁PPT展示Gemini 3 Pro的主要功能亮點，採用谷歌的視覺風格，包含圖表和文本信息
 reference_images: []
-prompt: 生成一页PPT，介绍Gemini 3 Pro主要功能亮点，谷歌的视觉风格
+prompt: 生成一頁PPT，介紹Gemini 3 Pro主要功能亮點，谷歌的視覺風格
 submitter: ''
 submitter_link: ''
 capability_code: C3

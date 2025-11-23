@@ -1,12 +1,12 @@
-title: MBTI 16型人格图（中文版）
-author: AIGC 创意猎人
+title: MBTI 16型人格圖（中文版）
+author: AIGC 創意獵人
 author_link: ''
 source_links:
 - url: https://mp.weixin.qq.com/s/DvM-1_aVjItH_WunNeQ3ew
 image: 416.output.1.webp
-alt_text: 一幅展示16种MBTI人格类型的图表，标注中文名称和特征
+alt_text: 一幅展示16種MBTI人格類型的圖表，標註中文名稱和特徵
 reference_images: []
-prompt: 一图画出MBTI 16型人格图，中文版
+prompt: 一圖畫出MBTI 16型人格圖，中文版
 submitter: ''
 submitter_link: ''
 capability_code: C3

@@ -1,12 +1,12 @@
-title: 航空发动机3D结构透视图
-author: AIGC 创意猎人
+title: 航空發動機3D結構透視圖
+author: AIGC 創意獵人
 author_link: ''
 source_links:
 - url: https://mp.weixin.qq.com/s/DvM-1_aVjItH_WunNeQ3ew
 image: 417.output.1.webp
-alt_text: 一幅航空发动机的3D结构渲染透视图，图中标注了各个部位的名称，展示了发动机的内部构造和设计细节。
+alt_text: 一幅航空發動機的3D結構渲染透視圖，圖中標註了各個部位的名稱，展示了發動機的內部構造和設計細節。
 reference_images: []
-prompt: 画出航空发动机的3D结构渲染透视图，并用中文标出各个部位的名字
+prompt: 畫出航空發動機的3D結構渲染透視圖，並用中文標出各個部位的名字
 submitter: ''
 submitter_link: ''
 capability_code: C1
