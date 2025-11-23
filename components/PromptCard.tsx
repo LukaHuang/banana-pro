@@ -3,6 +3,7 @@
 import React, { forwardRef, useState } from 'react';
 import { Case } from '@/lib/cases';
 import { useI18n } from '@/lib/i18n';
+import ImageModal from './ImageModal';
 
 /**
  * PromptCard 提示卡片元件
@@ -26,6 +27,8 @@ interface PromptCardProps {
 
 export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data }, ref) => {
   const [copied, setCopied] = useState(false);
+  const [vertexAICopied, setVertexAICopied] = useState(false);
+  const [modalImage, setModalImage] = useState<{ src: string; alt: string } | null>(null);
   const { t, convertText, language, shouldShowChineseContent } = useI18n();
 
   const handleCopyPrompt = () => {
@@ -35,11 +38,20 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
   };
 
   const handleOpenVertexAI = () => {
-    const vertexUrl = 'https://aistudio.google.com/prompts/new_chat';
-    window.open(vertexUrl, '_blank', 'noopener,noreferrer');
+    // Copy prompt to clipboard
+    navigator.clipboard.writeText(data.prompt);
+    setVertexAICopied(true);
+
+    // Wait 1 second, then open Vertex AI and reset the copied state
+    setTimeout(() => {
+      const vertexUrl = 'https://console.cloud.google.com/vertex-ai/studio/';
+      window.open(vertexUrl, '_blank', 'noopener,noreferrer');
+      setVertexAICopied(false);
+    }, 1000);
   };
 
   return (
+    <>
     <div ref={ref} className="h-full flex flex-col justify-between border-4 border-black bg-white p-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-all hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
       <div>
         <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
@@ -75,7 +87,10 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
             {/* Output Image Column - LEFT (3 columns) */}
             <div className="col-span-3">
               <p className="mb-2 font-bold uppercase text-xs text-black">{t('card.output')}</p>
-              <div className="border-4 border-black bg-gray-50">
+              <div
+                className="border-4 border-black bg-gray-50 cursor-pointer hover:border-yellow-400 transition-colors"
+                onClick={() => setModalImage({ src: data.img, alt: data.title })}
+              >
                 <img
                   src={data.img}
                   alt={data.title}
@@ -91,7 +106,11 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
               {data.referenceImages && data.referenceImages.length > 0 ? (
                 <div className="flex flex-col gap-3">
                   {data.referenceImages.map((refImg, index) => (
-                    <div key={index} className="border-4 border-black bg-gray-50">
+                    <div
+                      key={index}
+                      className="border-4 border-black bg-gray-50 cursor-pointer hover:border-yellow-400 transition-colors"
+                      onClick={() => setModalImage({ src: refImg, alt: `參照圖 ${index + 1}` })}
+                    >
                       <img
                         src={refImg}
                         alt={`參照圖 ${index + 1}`}
@@ -125,7 +144,7 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
             onClick={handleOpenVertexAI}
             className="border-2 border-black bg-purple-400 py-3 text-center font-black uppercase text-xs text-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transition-all hover:bg-purple-500 hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px]"
           >
-            {t('card.vertexai')}
+            {vertexAICopied ? t('card.copied') : t('card.vertexai')}
           </button>
           {data.source && (
             <a
@@ -140,6 +159,15 @@ export const PromptCard = forwardRef<HTMLDivElement, PromptCardProps>(({ data },
         </div>
       </div>
     </div>
+
+    {modalImage && (
+      <ImageModal
+        src={modalImage.src}
+        alt={modalImage.alt}
+        onClose={() => setModalImage(null)}
+      />
+    )}
+    </>
   );
 });
 
