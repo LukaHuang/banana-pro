@@ -40,7 +40,7 @@ export default function ImageModal({ src, alt, onClose }: ImageModalProps) {
         <img
           src={src}
           alt={alt}
-          className="max-h-[90vh] max-w-full object-contain"
+          className="max-h-[90vh] max-w-full object-contain rounded-lg"
           onClick={(e) => e.stopPropagation()}
         />
       </div>

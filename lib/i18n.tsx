@@ -82,7 +82,6 @@ const translations = {
     'card.viewSource': '查看來源',
     'pagination.prev': '上一頁',
     'pagination.next': '下一頁',
-    'footer.text': '由 Next.js & RetroUI 風格驅動',
     'footer.source': '提詞來自',
     'language.toggle': 'EN',
   },
@@ -102,7 +101,7 @@ const translations = {
     'card.viewSource': 'View Source',
     'pagination.prev': 'Previous',
     'pagination.next': 'Next',
-    'footer.text': 'Powered by Next.js & RetroUI Style',
+    'footer.source': 'Prompts from',
     'language.toggle': '中文',
   },
 };
